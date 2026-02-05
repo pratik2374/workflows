@@ -1,0 +1,24 @@
+JUST EDIT THE MODEL NAME AND PROVIDER IN THE BELOW GIVEN PROMPT 
+YOU MAY ADD MORE INSTRUCTIONS/DESCRIPTION IF NEEDED 
+THEN PASTE IN THE ANTIGRAVITY CHAT
+--------------------------------------------
+
+Model name: MODEL_NAME
+Provider: PROVIDER_NAME
+
+Task :(COMPLETE ALL THE TASKS LISTED BELOW)
+
+1. Generate a notebook for the model following the guidelines :
+    - use notebook.md present in the same directory
+    - use the model name and provider given above
+    - [ANY SPECIFIC INSTRUCTIONS]
+
+2. Generate a streamlit app for the model following the guidelines :
+    - use streamlit_app.md present in the same directory
+    - use the model name and provider given above
+    - [ANY SPECIFIC INSTRUCTIONS]
+
+3. Generate a tweet for the model following the guidelines :
+    - use tweet_cli_prompt.md present in the same directory
+    - use the generated notebook and streamlit app to generate the tweet
+    - give 2 tweetsin separete files one for notebook and one for streamlit app
